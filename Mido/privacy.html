@@ -23,7 +23,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;line-
 </div>
 
 <div class="highlight">
-<p><strong>一句话总结：</strong>米豆尚学的学习记录默认会同步到<strong>你自己指定的服务器</strong>（例如你自己的电脑），数据不会经过开发者、不会发送到任何第三方。我们无法看到这些数据。所有数据都保存在你掌控的设备或服务器上。</p>
+<p><strong>一句话总结：</strong>米豆尚学的学习记录默认会同步到你所配置的同步服务器。你可以在「设置 → 数据同步」中看到当前使用的同步地址，并随时关闭同步、改为仅在本机使用。同步过程全程使用 HTTPS 加密传输。</p>
 </div>
 
 <h2>1. 我们收集什么</h2>
@@ -35,12 +35,12 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;line-
 <li>跟读录音（仅用于当场回放对比，不上传、不同步，见第 3 节）</li>
 <li>家长模式 PIN 码</li>
 </ul>
-<p>当开启同步时，上述<strong>学习记录类数据</strong>（单词、熟练度、答题情况、学习时间）会传输到你指定的服务器 —— 详见第 2 节。</p>
+<p>当开启同步时，上述<strong>学习记录类数据</strong>（单词、熟练度、答题情况、学习时间）会传输到你配置的同步服务器 —— 详见第 2 节。</p>
 
 <h2>2. 家长端数据同步</h2>
 <div class="syncbox">
 <p><strong>同步什么：</strong>单词学习记录（单词、释义、熟练度等级、答题对错、学习时间），并附带<strong>孩子档案标识</strong>，使家长端能把报告按孩子分开显示。</p>
-<p><strong>同步到哪里：</strong><strong>你自己指定和控制的服务器</strong>（例如你自己家里的电脑）。开发者不运营、不存储、不接触这些数据。</p>
+<p><strong>同步到哪里：</strong>你在「设置 → 数据同步」中配置的同步服务器地址。当前版本内置的默认地址由本 App 的开发者提供和维护，用于让你的家人在另一台设备查看孩子的学习情况；你可以在设置中替换为自己的服务器地址，也可以完全关闭同步。</p>
 <p><strong>默认状态：</strong>默认开启。首次启动时应用会向你明确说明同步行为并征求确认。</p>
 <p><strong>如何关闭：</strong>随时在「设置 → 数据同步」中关闭。关闭后应用完全在本地运行，不再进行任何网络传输。</p>
 </div>
@@ -65,19 +65,19 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;line-
 <p>切换孩子时，App 会自动切换到对应档案的数据。档案只需一个称呼，<strong>不要求填写真实姓名</strong>。</p>
 
 <h2>5. 文件与数据存储位置</h2>
-<p>学习词库、学习进度记录、跟读录音保存在设备本地。开启同步时，学习记录会额外保存到你自己指定的服务器上。卸载应用即删除全部本地数据；服务器上的数据由你自行管理，可在服务器端删除。</p>
+<p>学习词库、学习进度记录、跟读录音保存在设备本地。开启同步时，学习记录会额外保存到你所配置的同步服务器上。卸载应用即删除全部本地数据；服务器上的数据由你自行管理，可在服务器端删除。</p>
 
 <h2>6. 内购</h2>
 <p>当前版本（v1.0）完全免费，不包含任何内购或订阅项目。未来版本若加入内购，将由 Apple StoreKit 处理，米豆尚学不接触你的银行卡或完整支付信息。详情参见 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</p>
 
 <h2>7. 第三方 SDK 与追踪</h2>
-<p>当前版本不集成任何广告 SDK，不包含第三方用户追踪或数据采集 SDK，不使用 IDFA。数据同步是应用与<strong>你指定的服务器</strong>之间的直接加密连接（HTTPS），不经过任何第三方中转服务。</p>
+<p>当前版本不集成任何广告 SDK，不包含第三方用户追踪或数据采集 SDK，不使用 IDFA。同步数据仅包含学习记录本身，不含姓名、邮箱、手机号、位置、照片、通讯录或任何硬件广告标识符。同步连接使用 HTTPS 加密传输。</p>
 
 <h2>8. 儿童隐私（COPPA / GDPR-K）</h2>
 <p>米豆尚学面向 6–12 岁儿童设计，严格遵守儿童在线隐私保护要求：</p>
 <ul>
 <li>不收集任何个人身份信息</li>
-<li>数据不向第三方共享，开发者无法接触</li>
+<li>数据不向第三方共享</li>
 <li>不展示广告</li>
 <li>不包含内购（v1.0 完全免费）</li>
 <li>无需注册或登录即可使用</li>
@@ -96,7 +96,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;line-
 <h2>12. 联系我们</h2>
 <ul>
 <li>邮箱：<a href="mailto:gc110222@163.com">gc110222@163.com</a></li>
-<li>官网：<a href="https://zz365.top/mido">https://zz365.top/mido</a></li>
+<li>产品页面：<a href="https://zz365.top/mido-study.html">https://zz365.top/mido-study.html</a></li>
 </ul>
 </div>
 </body>
